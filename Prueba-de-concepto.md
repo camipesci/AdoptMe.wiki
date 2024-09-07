@@ -5,5 +5,5 @@
 
 ## Casos de Uso
 
-![image](https://github.com/user-attachments/assets/aa4a924d-0247-4aaa-8fd1-d874325f9dc6)
+![image](https://github.com/user-attachments/assets/d82f59e2-6a03-4596-ad58-b85a5b474e02)
 
