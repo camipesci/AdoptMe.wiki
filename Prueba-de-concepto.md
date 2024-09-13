@@ -3,7 +3,7 @@
 * Se muestra todo el catalogo de mascotas que estan en adopcion con su Nombre, Edad y una breve descripcion. 
 * Opcion de poder filtrar por las principales caracteristicas Tipo (Perro/Gato), Genero (Macho/Hembra), Edad (rangos Cachorro-Joven-Adulto) y tamaño (Chico/Mediano/Grande). 
 
-## Casos de Uso
+# Casos de Uso
 
 ![image](https://github.com/user-attachments/assets/8b4416cb-ee4c-4446-bfc3-3166d677819f)
 
