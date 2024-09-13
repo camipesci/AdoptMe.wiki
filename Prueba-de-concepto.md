@@ -7,6 +7,7 @@
 
 ![image](https://github.com/user-attachments/assets/8b4416cb-ee4c-4446-bfc3-3166d677819f)
 
+Como usuario, 
 # Frontend
 
 Los principales componentes son:
