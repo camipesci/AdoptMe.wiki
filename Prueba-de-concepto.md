@@ -1,9 +1,26 @@
 # Objetivo
 
-* Mostrar el flujo principal de busqueda para poder adoptar una mascota.
-* Definir como se logra el match entra la mascota y la persona.
+* Se muestra todo el catalogo de mascotas que estan en adopcion con su Nombre, Edad y una breve descripcion. 
+* Opcion de poder filtrar por las principales caracteristicas Tipo (Perro/Gato), Genero (Macho/Hembra), Edad (rangos Cachorro-Joven-Adulto) y tamaño (Chico/Mediano/Grande). 
 
 ## Casos de Uso
 
-![image](https://github.com/user-attachments/assets/d82f59e2-6a03-4596-ad58-b85a5b474e02)
+![image](https://github.com/user-attachments/assets/8b4416cb-ee4c-4446-bfc3-3166d677819f)
+
+# Frontend
+
+Los principales componentes son:
+
+adoptions.component.ts  -> Contiene la logica para mostrar el perfil de la mascota que esta en adopcion    
+adoptions-service.ts    -> Se encarga de interactuar para realizar peticiones a los distintos endpoints provistos por el backend. (Adopciones)
+
+Componentes compartidos
+shared.module.ts
+
+filters.component.ts      -> Contiene la logica para mostrar los filtros 
+side-bar.componet.ts      -> Menu de navegacion
+header-user.component.ts  -> Contiene el logo de la aplicacion (Futuro contendra informacion del usuario)
+
+# Backend
+
 
