@@ -23,4 +23,7 @@ header-user.component.ts  -> Contiene el logo de la aplicacion (Futuro contendra
 
 # Backend
 
+# Diagrama entidad-relacion
+
+![image](https://github.com/user-attachments/assets/07dd38b2-b250-4319-9bd2-4dbfb40dcf6e)
 
