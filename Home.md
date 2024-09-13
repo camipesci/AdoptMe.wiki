@@ -1,7 +1,8 @@
 # **Bienvenido a Adopt-Me**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d1738fb4-b67a-4b98-b887-1a3bb44d5be1" alt="LOGO_ADOPTME" width="200"/>
+![Banner4](https://github.com/user-attachments/assets/fb613f68-d8e7-47b6-a6bc-450238b5dc08)
+
 </p>
 
 
