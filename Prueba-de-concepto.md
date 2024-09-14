@@ -4,11 +4,9 @@
 * Opcion de poder filtrar por las principales caracteristicas Tipo (Perro/Gato), Genero (Macho/Hembra), Edad (rangos Cachorro-Joven-Adulto) y tamaño (Chico/Mediano/Grande). 
 
 # Casos de Uso
-
+## Busqueda de adopcion
 ![image](https://github.com/user-attachments/assets/8b4416cb-ee4c-4446-bfc3-3166d677819f)
 
-# Casos de Uso
-## Busqueda de adopcion
 
 Como usuario con ayuda de filtros voy a buscar una mascota para adoptar.
 
