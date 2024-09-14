@@ -19,7 +19,7 @@ Adopt-Me es una aplicación pensada para rescatar, rehabilitar y dar en adopció
 
 ## *Tecnologias*
 
-* Java
+* Spring
 * Angular
 * MySQL
 
