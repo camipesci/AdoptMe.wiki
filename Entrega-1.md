@@ -1,6 +1,6 @@
 # Objetivo
 
-* Se muestra pantalla para poder crear una mascota
+* Se muestra pantalla para poder crear una adopcion
 * Ver pantalla con las adopciones que tengo
 
 # Casos de Uso
