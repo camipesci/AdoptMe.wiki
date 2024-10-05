@@ -1,1 +1,1 @@
-https://cdn.discordapp.com/attachments/882045000756641863/1291934527744249959/Diagrama_de_arquitectura.png?ex=6701e74a&is=670095ca&hm=a5352864dd14091defe27b8d837a89c16462f7f49a2148803ec949579acd332e&
+![Diagrama_de_arquitectura](https://github.com/user-attachments/assets/2dd6880b-6124-4d33-bfd3-b2b83929e6bf)
