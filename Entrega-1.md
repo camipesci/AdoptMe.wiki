@@ -1,5 +1,6 @@
 # Objetivo
 
+* Se crea pantalla de Login
 * Se muestra pantalla para poder crear una adopcion
 * Ver pantalla con las adopciones que tengo
 
