@@ -20,3 +20,6 @@ Nombre, Edad, Tipo, Tamaño, Genero, Color, Raza, Imagan y Descripcion.
 
 # Ver mis adopciones
 El usuario puede ser la lista de sus mascotas publicadas.
+
+#Diagrama Arquitectura (https://github.com/camipesci/AdoptMe/wiki/Diagrama-de-Arquitectura)
+
