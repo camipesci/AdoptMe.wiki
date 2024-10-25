@@ -10,10 +10,10 @@
 ![image](https://github.com/user-attachments/assets/0e155e94-8f03-47f7-bef8-ab4302a34d69)
 
 ## Pantalla principal
-El usuario puede ver el perfil de la mascota (Foto, nombre, edad, color etc) le puede dar al boton LIKE para realizar posible adopcion y X para que no aparezca mas.
+El usuario puede ver el perfil de la mascota (Foto, nombre, edad, color etc) le puede dar al boton LIKE para postaularse como adoptante y X para rechazar la adopcion y que no aparezca en el feed.
 
 ## Pantalla Perfil
-El usuario puede ser sus datos personales.(Esta pantalla se utilizara para mostrar como posible adoptante)
+El usuario puede observar el detalle de sus datos y los perfiles de los posibles adoptantes.
 
 ## Ver mis solicitudes
 El usuario puede ver a las mascotas que le dio LIKE.
