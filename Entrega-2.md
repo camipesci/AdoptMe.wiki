@@ -9,7 +9,7 @@
 
 ![image](https://github.com/user-attachments/assets/0e155e94-8f03-47f7-bef8-ab4302a34d69)
 
-## Pantalla de buusqueda
+## Pantalla de busqueda
 El usuario puede ver el perfil de la mascota (Foto, nombre, edad, color etc) le puede dar al boton LIKE para postaularse como adoptante y X para rechazar la adopcion y que no aparezca en el feed.
 
 ## Pantalla Perfil
@@ -19,7 +19,7 @@ El usuario puede observar el detalle de sus datos y los perfiles de los posibles
 El usuario puede ver a las mascotas que le dio LIKE.
 
 
-## Ver mis adopaciones
+## Ver mis adopciones
 El usuario puede ver la cantidad de usuarios que le dieron like a la mascota
 
 ## Diagrama de Arquitectura
