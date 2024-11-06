@@ -2,7 +2,7 @@
 
 * Se agrega geolocalizacion, cuando te registras tenes que completar el registro con tu ubicacion.
 * Crear una adopcion se pueden subir mas de una foto
-* Mis adopciones se muestran mas de una foto por perfil
+* Busqueda de adopcion se muestran mas de una foto por perfil
 * Animacion del ME GUSTA Y RECHAZO
 * Poder filtrar por distancia
 * Pantalla perfil se agrega un boton de BACK para regresar cuando se ve un perfil desde mis adopciones.
