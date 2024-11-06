@@ -4,6 +4,7 @@
 * Crear una adopcion se pueden subir mas de una foto
 * Mis adopciones se muestran mas de una foto por perfil
 * Animacion del ME GUSTA Y RECHAZO
+* Poder filtrar por distancia
 * Pantalla perfil se agrega un boton de BACK para regresar cuando se ve un perfil desde mis adopciones.
 * Se agrega boton de wsp y email para comunicacion entre adoptante y dueño.
 
