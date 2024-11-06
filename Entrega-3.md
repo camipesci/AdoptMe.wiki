@@ -10,4 +10,16 @@
 
 ![image](https://github.com/user-attachments/assets/d712eee7-1c07-4ba3-85b0-ec8f0772db78)
 
+## Perfil
+Cuando en mis adopciones ves la lista de solicitantes te direcciona al perfil de cada uno se agrego un boton de BACK para volver a la pantalla que estabas.
+
+##Busqueda adopcion
+Se muestran mas de 1 foto por perfil de una adopcion, y se agrego animacion en los botones de ME GUSTA y RECHAZO y se puede filtar por distancia.
+
+##Crear adopcion
+Se puede subir mas de 1 foto por perfil.
+
+##Ver mis adopciones 
+Se agregan boton de wsp y email para su comunicacion.
+
 
