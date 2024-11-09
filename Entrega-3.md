@@ -17,7 +17,7 @@ Cuando en mis adopciones ves la lista de solicitantes te direcciona al perfil de
 Se muestran mas de 1 foto por perfil de una adopcion, y se agrego animacion en los botones de ME GUSTA y RECHAZO y se puede filtar por distancia.
 
 ## Crear adopcion
-Se puede subir mas de 1 foto por perfil.
+Se puede subir mas de 1 foto por mascota
 
 ## Ver mis adopciones 
 Se agregan boton de wsp y email para su comunicacion.
