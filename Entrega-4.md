@@ -1,8 +1,7 @@
 # Objetivo
 
 * Se agrega algoritmo de puntaje de busqueda
-* Se crear 2 notificaciones tanto para cuando le dan Like a una mascota como para cuando aceptan tu solicitud de adopcion.
-* Se agrega en la pantalla un icono de notificaciones.
+* Se crea 2 notificaciones tanto para cuando le dan Like a una mascota como para cuando aceptan tu solicitud de adopcion.
 * En la pantalla de busqueda de adopcion se agrega la rueda de % de match que tiene.
 
 ![image](https://github.com/user-attachments/assets/1133bfc1-7a79-4742-b888-cc95cf41bd52)
