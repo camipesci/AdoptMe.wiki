@@ -9,9 +9,9 @@
 ## Busqueda adopcion
 Se muestran los perfiles de las mascotas según nuestro algoritmo de busqueda el cual evalua los siguientes atributos:
 
-Distancia - Principal atributo que mas suma puntaje.
-Edad - Le damos prioridad a las mascotas adultas.
-Tamaño - Segun el hogar de la persona y tamaño de la mascota, es decir, mascotas chicas para cualquier hogar y las grandes para lugares mas amplios.
+* Distancia - Principal atributo que mas suma puntaje.
+* Edad - Le damos prioridad a las mascotas adultas.
+* Tamaño - Segun el hogar de la persona y tamaño de la mascota, es decir, mascotas chicas para cualquier hogar y las grandes para lugares mas amplios.
 
 Con este calculo se reordenan las mascotas segun su puntaje de match.
 
